@@ -1,4 +1,4 @@
-# Kangal Admin API 1.0.0 PHP SDK
+# Kangal Admin API 1.0.1 PHP SDK
 
 The package contains 585 generated operation methods. See [REFERENCE.md](REFERENCE.md) for the complete method, HTTP verb, path, and response-model index.
 
